@@ -6,48 +6,35 @@ Live di https://mra1.my.id (GitHub Pages di belakang Cloudflare). Alamat lama
 
 ## Bentuk halaman
 
-Situs disusun seperti **changelog produk** dan dipecah jadi lima halaman pendek yang
-memakai satu stylesheet dan satu skrip:
+Kertas hangat, garis putus-putus, dan satu foto kampung usaha di tepi sungai yang hidup: air bergelombang,
+matahari terbenam di balik gunung, bulan terbit, lalu lampu menyala. Tombolnya sekaligus mengganti mode siang dan malam.
 
 | Berkas | Fungsi |
 |---|---|
-| `index.html` | Beranda: nama, peran, satu kalimat, aksi; tiga rilis terbaru; ringkasan keahlian; kontak |
-| `rilis.html` | Semua 16 rilis urut dari terbaru dengan rel tanggal, chip saringan status, dan per project: Masalah / Solusi / Hasil, stack, tautan, screenshot |
-| `server.html` | Server produksi: diagram, spesifikasi, yang sudah diverifikasi, tiga pelajaran |
-| `keahlian.html` | Tabel keahlian dengan kolom "Dipakai di" yang menunjuk ke rilis, plus cara kerja |
-| `kontak.html` | Semua kontak dan tautan CV |
-| `cv.html` | CV versi cetak (Ctrl+P → simpan sebagai PDF) |
-| `style.css` | Seluruh gaya; token warna dan huruf ada di `:root` |
-| `script.js` | Tahun di kolofon, chip saringan status, kemunculan entri saat digulir |
-| `fonts/mona-sans.woff2` | Satu berkas huruf variabel (Mona Sans, OFL), di-host sendiri |
-| `img/` | Avatar, screenshot project (WebP), gambar OG, dan `tech.svg` (sprite logo teknologi dari devicon + simpleicons, dibuat `build_icons.py`); tiap berkas punya sidecar `.json` asal-usul |
-| `PRODUCT.md`, `DESIGN.md` | Fakta produk dan sistem desain untuk pekerjaan berikutnya |
+| `index.html` | Beranda: kalimat utama, proyek pilihan, cara kerja, Ownertech.id, server, layanan |
+| `rilis.html` | Semua proyek dari yang terbaru, dengan saringan status |
+| `server.html` | Diagram, spesifikasi, hal yang sudah diuji, pelajaran |
+| `keahlian.html` | Keahlian beserta proyek yang memakainya |
+| `kontak.html` | Semua kontak |
+| `cv.html` | CV siap cetak |
+| `style.css` | Seluruh gaya dan animasi |
+| `langit.js` | Hero siang dan malam (WebGL) serta pergantian tema |
+| `script.js` | Menu HP, geser proyek, tab, saringan, dan kemunculan saat digulir |
+| `fonts/` | Mona Sans dan Source Serif 4 (ukuran display), keduanya OFL |
+| `img/` | Foto hero (`hero/`), foto layar, logo. Asal tiap gambar ada di berkas `.json` di sebelahnya |
 
 ## Mengubah isi
 
-- Rilis baru: salin satu blok `<article class="release">` di `rilis.html` ke bulan yang
-  sesuai (atau buat `<div class="month">` baru), isi `data-status` dengan `live`, `demo`,
-  `private`, atau `public`, dan pakai label status yang sama di dalam `<h2>`. Kalau masuk
-  tiga terbaru, perbarui juga blok di `index.html` (di sana judulnya `<h3>`).
-- Navigasi atas (`header.topbar`) ada di tiap berkas HTML dengan markup yang sama; tandai halaman aktif dengan
-  `aria-current="page"` (garis bawah tinta). Di bawah 900 px menu lipat lewat tombol hamburger; tanpa JS menu
-  selalu terbuka. Bar jadi tembus pandang saat halaman digulir.
-- Screenshot: `img/projects/`, lebar 1280 px, WebP, plus sidecar `.json` yang mencatat asalnya.
-  Aplikasi privat dipotret dari aplikasi yang dijalankan lokal (Restotech, PlatformHQ, Amin
-  Cloud, dan klien desktop Ownertech yang tersambung ke API lokalnya) atau dari screenshot dogfood di
-  repo-nya (Homtech); Catat Fiq dari build Windows sementara; handportal memakai ilustrasi SVG inline atas
-  permintaan pemilik, bukan foto.
-- Keahlian dan kontak diedit langsung; CV di `cv.html` berdiri sendiri.
-- Tautan yang mati harus dihapus, bukan dibiarkan (demo App-POS dihapus 2026-09-15 karena 404).
+- Proyek baru: salin satu `<article class="project">` di `rilis.html`, isi `data-status` dengan `live`, `progress`,
+  `demo`, `private`, atau `public`. Tambahkan kelas `wide` jika punya daftar Masalah, Solusi, Hasil. Lalu perbarui
+  angka di tombol saringan dan tautan "Semua ... proyek" di `index.html`.
+- Kepala dan kaki halaman sama di lima berkas. Tandai halaman aktif dengan `aria-current="page"`.
+- `data-rv` di sebuah elemen membuatnya muncul saat digulir. Tanpa JavaScript isinya tetap tampil.
 
-## Penting saat deploy: naikkan penanda versi
+## Penting saat terbit: naikkan penanda versi
 
-Cloudflare menyimpan HTML **10 menit** tapi CSS dan JS **4 jam**. Tanpa penanda versi,
-pengunjung lama mendapat HTML baru dengan CSS lama dan halaman tampil rusak sampai empat jam.
-
-**Setiap kali mengubah `style.css` atau `script.js`, ganti semua `?v=...` di kelima berkas HTML
-(termasuk `og:image`) dan tautan balik di `cv.html` dengan nilai baru**, misalnya
-`?v=20260916a`. Berkas yang tidak pernah berubah (`fonts/`, `img/`) tidak perlu penanda.
+Cloudflare menyimpan HTML 10 menit, tetapi CSS dan JS 4 jam. **Setiap kali mengubah `style.css`, `script.js`, `langit.js`, atau foto hero,
+ganti semua `?v=...` di keenam berkas HTML.** Nilai terakhir: `20261202d`.
 
 ## Menjalankan lokal
 

@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CV — Muhammad Rafiq Amin</title>
+  <title>CV | Muhammad Rafiq Amin</title>
   <meta name="description" content="Curriculum vitae Muhammad Rafiq Amin: Full-Stack Web Developer dan DevOps Engineer. Laravel, Next.js, Flutter, MikroTik, Proxmox." />
   <meta name="robots" content="noindex" />
+  <script>(function (r) { var t; try { t = localStorage.getItem("tema"); } catch (e) { t = ""; } r.setAttribute("data-tema", t || (matchMedia("(prefers-color-scheme: dark)").matches ? "malam" : "siang")); })(document.documentElement);</script>
   <link rel="icon" href="img/favicon.png" type="image/png" />
   <style>
     @font-face {
@@ -18,13 +19,18 @@
     }
     :root {
       --bg: #ffffff;
-      --bg-2: #f6f7f8;
-      --ink: #111318;
-      --ink-2: #5b6068;
-      --rule: #e6e8eb;
-      --rule-2: #d3d6db;
-      --live: #0f7b3f;
+      --bg-2: #f7f5ee;
+      --ink: #1d1c19;
+      --ink-2: #57554e;
+      --rule: #e9e6dd;
+      --rule-2: #d6d2c6;
+      --live: #0d7440;
       --font: "Mona Sans", system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    /* Mode malam hanya mengubah latar di sekitar lembar; kertas CV tetap putih. */
+    @media screen {
+      :root[data-tema="malam"] { --bg-2: #0a0f1e; }
+      :root[data-tema="malam"] body { background: #0a0f1e; }
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { caret-color: var(--ink); scrollbar-color: #c4c8ce var(--bg); scrollbar-width: thin; }
@@ -58,7 +64,7 @@
       min-height: 40px;
       padding: 0 16px;
       border: 1px solid var(--rule-2);
-      border-radius: 6px;
+      border-radius: 999px;
       background: var(--bg);
       color: var(--ink);
       font: inherit;
@@ -68,9 +74,9 @@
       cursor: pointer;
       transition: background 0.15s ease, border-color 0.15s ease;
     }
-    .toolbar button { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+    .toolbar button { background: #1d4fd7; border-color: #1d4fd7; color: #fff; }
     .toolbar a:hover { background: var(--bg-2); border-color: #b9bec6; }
-    .toolbar button:hover { background: #2a2e36; border-color: #2a2e36; }
+    .toolbar button:hover { background: #163fb0; border-color: #163fb0; }
     .page {
       max-width: 210mm;
       margin: 0 auto;
@@ -88,7 +94,8 @@
       padding-bottom: 14px;
       border-bottom: 1px solid var(--ink);
     }
-    h1 { font-size: 30px; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; }
+    @font-face { font-family: "Source Serif Display"; font-weight: 400; font-display: swap; src: url("fonts/source-serif-display.woff2") format("woff2"); }
+    h1 { font-family: "Source Serif Display", Georgia, serif; font-size: 36px; font-weight: 400; line-height: 1.05; letter-spacing: -0.02em; }
     .title { margin-top: 6px; font-size: 15px; font-weight: 500; color: var(--ink-2); }
     .contact { display: grid; gap: 2px; font-size: 12.5px; font-style: normal; text-align: right; }
     h2 {
@@ -157,7 +164,7 @@
 </head>
 <body>
   <div class="toolbar">
-    <a href="index.html?v=20260916c">Kembali ke portofolio</a>
+    <a href="index.html?v=20261202d">Kembali ke portofolio</a>
     <button type="button" onclick="window.print()">Cetak / simpan sebagai PDF</button>
   </div>
   <main class="page">
@@ -172,89 +179,100 @@
         <a href="https://www.linkedin.com/in/muhammad-rafiq-amin-2524b4437">linkedin.com/in/muhammad-rafiq-amin-2524b4437</a>
         <a href="https://github.com/mrafiqamin24">github.com/mrafiqamin24</a>
         <a href="https://mra1.my.id">mra1.my.id</a>
-        <span>Kalimantan Barat, Indonesia · remote / on-site</span>
+        <span>Kalimantan Barat, Indonesia · jarak jauh atau datang langsung</span>
       </address>
     </header>
 
     <h2>Ringkasan</h2>
     <p class="summary">
-      Mahasiswa D3 Teknologi Informasi yang membangun aplikasi bisnis untuk toko, restoran, dan hotel
-      dengan Laravel, Next.js, dan Flutter, lalu menjalankannya di server Proxmox yang dirakit dan diamankan
-      sendiri. Terbiasa bekerja dari PRD, menulis uji otomatis, dan mendokumentasikan deploy. 980+ commit di
-      7 repo aktif, enam rilis live, satu server produksi. Terbuka untuk magang, freelance, dan full-time.
+      Mahasiswa D3 Teknologi Informasi dan pendiri Ownertech.id. Saya membuat aplikasi untuk toko, restoran, dan
+      hotel dengan Laravel, Next.js, dan Flutter, lalu menjalankannya di server Proxmox yang saya rakit dan amankan
+      sendiri. Terbiasa menulis rencana sebelum kode, membuat uji otomatis, dan mencatat cara pemasangan. Lebih dari
+      2.000 commit sejak Juni 2026. Terbuka untuk magang, freelance, dan kerja penuh waktu.
     </p>
 
     <h2>Keahlian</h2>
     <dl class="skills">
-      <div><dt>Backend</dt><dd>PHP 8, Laravel 12–13, Node.js/Express, REST API, Sanctum, JWT, RBAC, passkey/WebAuthn, Google Apps Script</dd></div>
-      <div><dt>Frontend</dt><dd>Next.js 16, React 19, TypeScript, Inertia, Tailwind CSS 4, Filament v5, HTML/CSS/JS tanpa framework</dd></div>
-      <div><dt>Mobile</dt><dd>Flutter, Dart, Riverpod, Drift + SQLite offline (Windows &amp; Android)</dd></div>
-      <div><dt>Data</dt><dd>MySQL 8.4, Prisma 6, SQLite, skema multi-tenant, migrasi</dd></div>
-      <div><dt>Jaringan</dt><dd>MikroTik RouterOS (hotspot, voucher, login kustom), RT/RW Net, firewall default-deny</dd></div>
-      <div><dt>Server</dt><dd>Proxmox VE 9, LXC, ZFS, Debian, systemd, Cloudflare Tunnel/Workers/DNS, Tailscale, SSH, GPG</dd></div>
-      <div><dt>Kualitas</dt><dd>Pest, PHPUnit, Vitest, Playwright, PHPStan level 8, ESLint, gitleaks, CI dengan MySQL</dd></div>
+      <div><dt>Backend</dt><dd>PHP 8, Laravel 12 dan 13, Node.js, Python (FastAPI), REST API, JWT, hak akses per peran, passkey</dd></div>
+      <div><dt>Frontend</dt><dd>Next.js 16, React 19, TypeScript, Inertia, Tailwind CSS 4, Filament 5, HTML/CSS/JavaScript</dd></div>
+      <div><dt>Mobile</dt><dd>Flutter, Dart, SQLite offline (Android dan Windows)</dd></div>
+      <div><dt>Data</dt><dd>MySQL 8.4, Prisma 6, SQLite, data banyak pelanggan, migrasi</dd></div>
+      <div><dt>Server</dt><dd>Proxmox VE 9, LXC, ZFS, Debian, systemd, Cloudflare Tunnel/Workers/Pages, Tailscale, SSH, GPG</dd></div>
+      <div><dt>Jaringan</dt><dd>MikroTik RouterOS, WireGuard, hotspot, firewall</dd></div>
+      <div><dt>Kualitas</dt><dd>Pest, Vitest, pytest, Playwright, PHPStan, ESLint, mypy, GitHub Actions di runner sendiri</dd></div>
       <div><dt>Alat</dt><dd>Git, Docker, VS Code</dd></div>
     </dl>
 
-    <h2>Project pilihan</h2>
+    <h2>Proyek pilihan</h2>
     <ul class="items">
       <li class="item">
-        <h3>Crypt-Man — pengelola kata sandi, kriptografi di browser <span class="tag tag-live">Live</span></h3>
-        <span class="when">Agu–Sep 2026</span>
-        <p>Argon2id + AES-256-GCM di Web Worker; server tidak pernah melihat plaintext. Live di crypt.amincloud.id, di server sendiri. 610 tes unit/integrasi + 82 E2E, Lighthouse 94/100/100.</p>
-        <span class="stack">Next.js · Prisma · MySQL 8.4 · Docker · Vitest · Playwright</span>
+        <h3>MR Hotel, pemesanan dan pengelolaan hotel <span class="tag tag-live">Bisa dibuka</span></h3>
+        <span class="when">Agu 2026 - sekarang</span>
+        <p>Tamu memesan kamar dalam enam langkah, petugas mengurus kamar, kas, dan laporan. Pindah dari Google Apps Script ke Next.js di server sendiri pada 3 November 2026. hotel.ownertech.id</p>
+        <span class="stack">Next.js · Prisma · MySQL 8.4 · Cloudflare Tunnel</span>
       </li>
       <li class="item">
-        <h3>Server produksi Proxmox VE <span class="tag tag-live">Live</span></h3>
-        <span class="when">Agu–Sep 2026</span>
-        <p>Ryzen 9, dua ZFS mirror, container web/redis/MySQL 8.4 dengan database hanya di bridge internal. Tanpa port web atau database terbuka ke internet; masuk hanya lewat Cloudflare Tunnel, Tailscale + 2FA, SSH kunci, dan WireGuard. Backup harian + off-site GPG, pembaruan keamanan otomatis.</p>
-        <span class="stack">Proxmox · ZFS · LXC · Debian · Cloudflare · Tailscale</span>
+        <h3>Crypt-Man, penyimpan kata sandi <span class="tag tag-live">Bisa dibuka</span></h3>
+        <span class="when">Agu 2026 - sekarang</span>
+        <p>Data dikunci di browser (Argon2id, AES-256-GCM), server hanya menerima teks acak. 692 uji otomatis lulus sebelum rilis. crypt.amincloud.id</p>
+        <span class="stack">Next.js · Prisma · MySQL 8.4 · Vitest · Playwright</span>
       </li>
       <li class="item">
-        <h3>MR Hotel — sistem pemesanan kamar <span class="tag tag-live">Live</span></h3>
-        <span class="when">Agu–Sep 2026</span>
-        <p>Web app di atas Google Spreadsheet: tamu memesan tanpa login, petugas login PIN untuk serah kunci, walk-in, verifikasi bayar, kas. Live di hotel.ownertech.id; ±9.900 baris, 105 commit, skrip verifikasi otomatis.</p>
-        <span class="stack">Google Apps Script · Sheets · Cloudflare</span>
+        <h3>Server produksi <span class="tag tag-live">Bisa dibuka</span></h3>
+        <span class="when">Sep 2026 - sekarang</span>
+        <p>Server rakitan (Ryzen 9, dua pasang disk kembar) untuk Crypt-Man, MR Hotel, Everloop, dan PlatformHQ. Basis data tertutup dari internet, cadangan harian, salinan terenkripsi di luar lokasi.</p>
+        <span class="stack">Proxmox VE 9 · ZFS · LXC · Debian · Cloudflare · Tailscale · WireGuard</span>
       </li>
       <li class="item">
-        <h3>Ownertech.id — POS multi-cabang dengan absensi wajah <span class="tag tag-private">Kode privat</span></h3>
-        <span class="when">Jun–Sep 2026</span>
-        <p>REST API Laravel 12 + Sanctum, klien Flutter Windows/Android dengan antrean offline, layanan pengenalan wajah (Python). 300 commit, 122 berkas uji Pest. Halaman produk ownertech.id dari Cloudflare Worker.</p>
-        <span class="stack">Laravel 12 · Flutter · MySQL 8.4 · Python · Pest</span>
+        <h3>Storeme.id, Restotech.id, Homtech.id <span class="tag">Kode privat</span></h3>
+        <span class="when">Jun 2026 - sekarang</span>
+        <p>Tiga produk Ownertech.id: kasir toko yang jalan tanpa internet, aplikasi restoran dengan QR meja dan papan dapur, serta aplikasi hotel yang menolak pesanan ganda di basis data.</p>
+        <span class="stack">Laravel 12 · Flutter · Next.js 16 · React 19 · Prisma 6</span>
       </li>
       <li class="item">
-        <h3>Restotech.id, Homtech.id, PlatformHQ <span class="tag tag-private">Kode privat</span></h3>
-        <span class="when">Jul–Sep 2026</span>
-        <p>Manajemen restoran multi-tenant (QR meja, kasir, dapur, loyalti, PWA); manajemen hotel dengan ledger anti double-booking; konsol operator di atas ketiganya dengan 2FA wajib. 120, 222, dan 113 commit.</p>
-        <span class="stack">Next.js 16 · React 19 · Prisma 6 · Laravel 13 · Filament v5</span>
+        <h3>Nopaste.Dev, editor kode dengan foto bukti <span class="tag tag-live">Bisa dibuka</span></h3>
+        <span class="when">Nov 2026</span>
+        <p>Menandai setiap hasil tempel dan membuat foto bukti bersegel tanda tangan digital. 642 uji unit dan 100 uji di situs online lulus. nopaste.mra1.my.id</p>
+        <span class="stack">React · TypeScript · CodeMirror 6 · Cloudflare Pages</span>
       </li>
       <li class="item">
-        <h3>Amin Cloud — penyimpanan awan keluarga <span class="tag tag-private">Kode privat</span></h3>
-        <span class="when">Sep 2026</span>
-        <p>Login passkey/WebAuthn, pemindaian ClamAV, thumbnail libvips. 146 berkas uji, PHPStan level 8.</p>
-        <span class="stack">Laravel 13 · Inertia · React 19 · Tailwind CSS 4</span>
+        <h3>Everloop, penyalur makanan surplus <span class="tag tag-live">Bisa dibuka</span></h3>
+        <span class="when">Nov 2026</span>
+        <p>Aplikasi Android untuk empat peran, lengkap dengan server dan panel admin. Dibuat untuk lomba November 2026, pembayaran dan kurir disimulasikan.</p>
+        <span class="stack">Flutter · Laravel 13 · Filament 5 · MySQL 8.4</span>
       </li>
       <li class="item">
-        <h3>Secure Viewer, Home.Net, MI Al-Amin <span class="tag">Demo statis / live</span></h3>
-        <span class="when">Mar–Jun 2026</span>
-        <p>Berbagi file lihat-saja dengan tautan sekali pakai (Node.js/Express); portal hotspot MikroTik dengan voucher dan QR; halaman sekolah MI Al-Amin Tumbang Titi. Demo dan kode di github.com/mrafiqamin24.</p>
-        <span class="stack">Node.js · RouterOS Hotspot · HTML/CSS/JS</span>
+        <h3>Kuantum AI, asisten AI lokal <span class="tag">Kode privat</span></h3>
+        <span class="when">Sep 2026 - sekarang</span>
+        <p>Chat, memori, bantuan kode, dan gambar yang berjalan di komputer sendiri. Versi 1.0 rilis 21 September 2026, dijaga 4.399 uji otomatis.</p>
+        <span class="stack">Python · FastAPI · React · SQLite</span>
+      </li>
+      <li class="item">
+        <h3>ManOS, sistem operasi dari flashdisk <span class="tag">Rilis terbatas</span></h3>
+        <span class="when">Okt 2026 - sekarang</span>
+        <p>Linux turunan Debian 13 yang lolos Secure Boot, bisa dipasang ke laptop, dan menerima pembaruan sendiri.</p>
+        <span class="stack">Debian live-build · KDE Plasma · Quickshell · Hyprland</span>
       </li>
     </ul>
 
     <div class="two">
       <section>
-        <h2>Pengalaman &amp; kegiatan</h2>
+        <h2>Pengalaman</h2>
         <ul class="items">
           <li class="item">
-            <h3>Freelance &amp; project mandiri</h3>
-            <span class="when">2025 – sekarang</span>
-            <p>Sistem pemesanan untuk sebuah hotel (MR Hotel), absensi GPS untuk Toko Berkah Jaya, halaman MI Al-Amin Tumbang Titi, pengelolaan hotspot RT/RW Net berbasis MikroTik (2026), router cabang lewat WireGuard, dan produk sendiri (Ownertech, Restotech, Homtech, Amin Cloud, PlatformHQ, Crypt-Man).</p>
+            <h3>Pendiri dan pengembang, Ownertech.id</h3>
+            <span class="when">Jun 2026 - sekarang</span>
+            <p>Merancang, membuat, memasang, dan merawat aplikasi usaha. Klien: MR Hotel, Toko Berkah Jaya, dan MI Al-Amin Tumbang Titi. ownertech.id</p>
+          </li>
+          <li class="item">
+            <h3>Pengelola jaringan</h3>
+            <span class="when">2026</span>
+            <p>Hotspot RT/RW berbasis MikroTik dan router cabang lewat WireGuard.</p>
           </li>
         </ul>
       </section>
       <section>
-        <h2>Pendidikan &amp; bahasa</h2>
+        <h2>Pendidikan dan bahasa</h2>
         <ul class="items">
           <li class="item">
             <h3>D3 Teknologi Informasi</h3>
@@ -264,15 +282,15 @@
           <li class="item">
             <h3>Bahasa</h3>
             <span class="when"></span>
-            <p>Indonesia (asli); Inggris teknis untuk dokumentasi dan kode.</p>
+            <p>Indonesia (asli). Inggris teknis untuk dokumentasi dan kode.</p>
           </li>
         </ul>
       </section>
     </div>
 
     <p class="foot">
-      <span>Portofolio lengkap dengan tautan live dan tanggal rilis: mra1.my.id</span>
-      <span class="num">September 2026</span>
+      <span>Semua proyek dan tautannya: mra1.my.id</span>
+      <span class="num">Desember 2026</span>
     </p>
   </main>
 </body>

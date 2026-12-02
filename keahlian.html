@@ -3,23 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Keahlian — Muhammad Rafiq Amin</title>
-  <meta name="description" content="Daftar keahlian Muhammad Rafiq Amin beserta project yang membuktikannya: backend, frontend dan mobile, jaringan dan server, kualitas dan cara kerja." />
+  <title>Keahlian | Muhammad Rafiq Amin</title>
+  <meta name="description" content="Daftar keahlian Muhammad Rafiq Amin beserta proyek yang membuktikannya: Laravel, Next.js, Flutter, MySQL, Proxmox, MikroTik, dan Cloudflare." />
   <meta name="author" content="Muhammad Rafiq Amin" />
   <link rel="canonical" href="https://mra1.my.id/keahlian.html" />
-  <meta name="theme-color" content="#ffffff" />
-  <script>document.documentElement.classList.add("js");</script>
-  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#fdfcf8" />
+  <script>(function (r) { r.classList.add("js"); var t; try { t = localStorage.getItem("tema"); } catch (e) { t = ""; } r.setAttribute("data-tema", t || (matchMedia("(prefers-color-scheme: dark)").matches ? "malam" : "siang")); })(document.documentElement);</script>
+
+  <meta property="og:type" content="profile" />
   <meta property="og:locale" content="id_ID" />
-  <meta property="og:title" content="Keahlian — Muhammad Rafiq Amin" />
-  <meta property="og:description" content="Setiap keahlian menunjuk ke rilis yang membuktikannya. Tidak ada keahlian tanpa bukti." />
+  <meta property="og:title" content="Keahlian | Muhammad Rafiq Amin" />
+  <meta property="og:description" content="Daftar keahlian Muhammad Rafiq Amin beserta proyek yang membuktikannya: Laravel, Next.js, Flutter, MySQL, Proxmox, MikroTik, dan Cloudflare." />
   <meta property="og:url" content="https://mra1.my.id/keahlian.html" />
-  <meta property="og:image" content="https://mra1.my.id/img/og-cover.jpg?v=20260916c" />
+  <meta property="og:image" content="https://mra1.my.id/img/og-cover.jpg?v=20261202d" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
+
   <link rel="icon" href="img/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
   <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="style.css?v=20260916c" />
+  <link rel="preload" href="fonts/source-serif-display.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css?v=20261202d" />
 </head>
 <body>
   <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
@@ -33,97 +38,108 @@
   <a class="skip-link" href="#isi">Langsung ke isi</a>
 
   <header class="topbar" id="topbar">
-    <a class="brand" href="index.html">
-      <img class="brand-avatar" src="img/avatar.webp" alt="" width="64" height="64" />
-      <span class="brand-name">Muhammad Rafiq Amin</span>
-    </a>
-    <nav class="site-nav" id="site-nav" aria-label="Halaman">
-      <ul>
-        <li><a href="index.html">Beranda</a></li>
-        <li><a href="rilis.html">Rilis</a></li>
-        <li><a href="server.html">Server</a></li>
-        <li><a href="keahlian.html" aria-current="page">Keahlian</a></li>
-        <li><a href="kontak.html">Kontak</a></li>
-      </ul>
-    </nav>
-    <a class="btn btn-primary btn-sm nav-cta" href="https://wa.me/6282152400352?text=Halo%20Rafiq%2C%20saya%20lihat%20portofolio%20Anda" target="_blank" rel="noopener">Chat WhatsApp</a>
-    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Buka menu">
-      <svg class="ico-menu" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path class="l1" d="M3 6h14" /><path class="l2" d="M3 10h14" /><path class="l3" d="M3 14h14" /></svg>
-    </button>
+    <div class="topbar-in">
+      <a class="brand" href="index.html">
+        <img class="brand-avatar" src="img/avatar.webp" alt="" width="64" height="64" />
+        <span>Muhammad Rafiq<span class="brand-last"> Amin</span></span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Buka menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8.5h16M4 15.5h16" /></svg></button>
+      <nav class="site-nav" id="site-nav" aria-label="Halaman">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="rilis.html">Proyek</a></li>
+          <li><a href="server.html">Server</a></li>
+          <li><a href="keahlian.html" aria-current="page">Keahlian</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <button type="button" class="tema" data-ganti aria-label="Ganti ke mode malam"><span aria-hidden="true"></span></button>
+        <a class="btn" href="cv.html?v=20261202d">Lihat CV</a>
+        <a class="btn btn-blue" href="https://wa.me/6282152400352?text=Halo%20Rafiq%2C%20saya%20lihat%20portofolio%20Anda" target="_blank" rel="noopener">Hubungi saya</a>
+      </div>
+    </div>
   </header>
 
   <main id="isi">
-    <section class="page-first" aria-labelledby="ttl-keahlian">
+    <div class="frame">
       <div class="page-head">
-        <h1 id="ttl-keahlian">Keahlian</h1>
-        <p>Kolom <em>Dipakai di</em> menunjuk ke rilis yang membuktikannya. Tidak ada keahlian tanpa bukti.</p>
+        <h1><span class="w" style="--i:0"><span>Keahlian</span></span></h1>
+        <p>Setiap keahlian disertai proyek yang memakainya, jadi Anda bisa memeriksanya sendiri.</p>
       </div>
-
       <div class="table-wrap">
         <table class="skills-table">
-          <thead>
-            <tr><th scope="col">Keahlian</th><th scope="col">Spesifikasi</th><th scope="col">Dipakai di</th></tr>
-          </thead>
+          <thead><tr><th scope="col">Keahlian</th><th scope="col">Rincian</th><th scope="col">Dipakai di</th></tr></thead>
           <tbody>
-            <tr class="group"><th scope="rowgroup" colspan="3">Backend dan data</th></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#php" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#laravel" /></svg></span>PHP · Laravel</th><td data-th="Spesifikasi">Laravel 12–13, Sanctum, queue, Pest dan PHPUnit</td><td data-th="Dipakai di"><a href="rilis.html#ownertech">Ownertech</a>, <a href="rilis.html#amin-cloud">Amin Cloud</a>, <a href="rilis.html#platformhq">PlatformHQ</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#nodejs" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#express" /></svg></span>Node.js · Express</th><td data-th="Spesifikasi">Streaming Range, PDF.js, mammoth</td><td data-th="Dipakai di"><a href="rilis.html#secure-viewer">Secure Viewer</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#jwt" /></svg></span>Desain API dan auth</th><td data-th="Spesifikasi">REST, JWT httpOnly, RBAC granular, passkey/WebAuthn</td><td data-th="Dipakai di"><a href="rilis.html#ownertech">Ownertech</a>, <a href="rilis.html#restotech">Restotech</a>, <a href="rilis.html#amin-cloud">Amin Cloud</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#mysql" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#prisma" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#sqlite" /></svg></span>MySQL 8.4 · Prisma · SQLite</th><td data-th="Spesifikasi">Skema multi-tenant, migrasi, ledger anti double-booking</td><td data-th="Dipakai di"><a href="rilis.html">Semua produk</a>, <a href="rilis.html#homtech">Homtech</a>, <a href="rilis.html#catat-fiq">Catat Fiq</a></td></tr>
-            <tr><th scope="row">Kriptografi di klien</th><td data-th="Spesifikasi">Argon2id, AES-256-GCM, Web Worker, Web Crypto</td><td data-th="Dipakai di"><a href="rilis.html#crypt-man">Crypt-Man</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#appsscript" /></svg></span>Google Apps Script</th><td data-th="Spesifikasi">Web app di atas Spreadsheet, trigger, kunci penulisan</td><td data-th="Dipakai di"><a href="rilis.html#mr-hotel">MR Hotel</a>, <a href="rilis.html#absensi-gps">Absensi GPS</a></td></tr>
-
-            <tr class="group"><th scope="rowgroup" colspan="3">Frontend dan mobile</th></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#nextjs" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#react" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#typescript" /></svg></span>Next.js · React · TypeScript</th><td data-th="Spesifikasi">Next.js 16 App Router, React 19, PWA, Recharts</td><td data-th="Dipakai di"><a href="rilis.html#restotech">Restotech</a>, <a href="rilis.html#homtech">Homtech</a>, <a href="rilis.html#crypt-man">Crypt-Man</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#inertia" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#tailwind" /></svg></span>Inertia · Tailwind CSS 4</th><td data-th="Spesifikasi">SPA di atas Laravel, Vite</td><td data-th="Dipakai di"><a href="rilis.html#amin-cloud">Amin Cloud</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#flutter" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#dart" /></svg></span>Flutter · Dart</th><td data-th="Spesifikasi">Riverpod, go_router, Dio, Drift + SQLite offline</td><td data-th="Dipakai di"><a href="rilis.html#ownertech">Ownertech</a>, <a href="rilis.html#catat-fiq">Catat Fiq</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#html5" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#css3" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#javascript" /></svg></span>HTML · CSS · JavaScript</th><td data-th="Spesifikasi">Tanpa framework, responsif, aksesibilitas dasar</td><td data-th="Dipakai di"><a href="https://github.com/mrafiqamin24/PortFolio" target="_blank" rel="noopener">Halaman ini</a>, <a href="rilis.html#mi-al-amin">MI Al-Amin</a>, <a href="rilis.html#home-net">Home.Net</a></td></tr>
-            <tr><th scope="row">Filament v5</th><td data-th="Spesifikasi">Panel admin, activitylog, 2FA</td><td data-th="Dipakai di"><a href="rilis.html#platformhq">PlatformHQ</a></td></tr>
-
-            <tr class="group"><th scope="rowgroup" colspan="3">Jaringan dan server</th></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#mikrotik" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#wireguard" /></svg></span>MikroTik RouterOS</th><td data-th="Spesifikasi">Hotspot, voucher, halaman login kustom, WireGuard, firewall</td><td data-th="Dipakai di"><a href="rilis.html#home-net">Home.Net</a>, <a href="server.html">Server produksi</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#proxmox" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#lxc" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#zfs" /></svg></span>Proxmox VE · LXC · ZFS</th><td data-th="Spesifikasi">Mirror, snapshot, vzdump, firewall per container</td><td data-th="Dipakai di"><a href="server.html">Server produksi</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#debian" /></svg></span>Linux Debian</th><td data-th="Spesifikasi">systemd, socket activation, fail2ban, unattended-upgrades</td><td data-th="Dipakai di"><a href="server.html">Container web, redis, app, db</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#cloudflare" /></svg></span>Cloudflare</th><td data-th="Spesifikasi">Tunnel, Workers, Pages, DNS</td><td data-th="Dipakai di"><a href="rilis.html#crypt-man">Crypt-Man</a>, <a href="rilis.html#ownertech">ownertech.id</a>, <a href="rilis.html#mr-hotel">MR Hotel</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#tailscale" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#gpg" /></svg></span>Tailscale · SSH · GPG</th><td data-th="Spesifikasi">ACL, kunci ed25519, enkripsi backup off-site</td><td data-th="Dipakai di"><a href="server.html">Akses admin dan backup</a></td></tr>
-
-            <tr class="group"><th scope="rowgroup" colspan="3">Kualitas dan cara kerja</th></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#vitest" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#playwright" /></svg></span>Uji otomatis</th><td data-th="Spesifikasi">Pest, PHPUnit, Vitest, Playwright; CI dengan MySQL berkontainer</td><td data-th="Dipakai di"><a href="rilis.html#crypt-man">Crypt-Man</a>, <a href="rilis.html#amin-cloud">Amin Cloud</a>, <a href="rilis.html#ownertech">Ownertech</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#eslint" /></svg></span>Analisis statis</th><td data-th="Spesifikasi">PHPStan level 8, Larastan, ESLint, Prettier, gitleaks</td><td data-th="Dipakai di"><a href="rilis.html#amin-cloud">Amin Cloud</a>, <a href="rilis.html#platformhq">PlatformHQ</a></td></tr>
-            <tr><th scope="row"><span class="ti-set"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#git" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#docker" /></svg></span>Git · Docker</th><td data-th="Spesifikasi">980+ commit di 7 repo aktif, docker-compose, Dockerfile</td><td data-th="Dipakai di"><a href="rilis.html">Semua produk</a>, <a href="rilis.html#crypt-man">Crypt-Man</a></td></tr>
-            <tr><th scope="row">Dokumentasi</th><td data-th="Spesifikasi">PRD, README, catatan deploy di tiap repo</td><td data-th="Dipakai di"><a href="rilis.html">Semua produk</a></td></tr>
+          <tr class="group"><th colspan="3" scope="rowgroup">Server aplikasi dan data</th></tr>
+          <tr><th scope="row">PHP dan Laravel<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#php" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#laravel" /></svg></div></th><td>Laravel 12 dan 13, Sanctum, antrean, Pest</td><td><a href="rilis.html#storeme">Storeme.id</a>, <a href="rilis.html#everloop">Everloop</a>, <a href="rilis.html#platformhq">PlatformHQ</a></td></tr>
+          <tr><th scope="row">Node.js<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#nodejs" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#express" /></svg></div></th><td>Express, API, berkas besar secara bertahap</td><td><a href="rilis.html#secure-viewer">Secure Viewer</a></td></tr>
+          <tr><th scope="row">Python<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#python" /></svg></div></th><td>FastAPI, SQLite, pengolahan gambar dan AI lokal</td><td><a href="rilis.html#kuantum">Kuantum AI</a>, <a href="rilis.html#handportal">handportal</a></td></tr>
+          <tr><th scope="row">API dan akun<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#jwt" /></svg></div></th><td>REST, JWT, hak akses per peran, passkey, verifikasi dua langkah</td><td><a href="rilis.html#homtech">Homtech.id</a>, <a href="rilis.html#restotech">Restotech.id</a>, <a href="rilis.html#amin-cloud">Amin Cloud</a></td></tr>
+          <tr><th scope="row">MySQL, Prisma, SQLite<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#mysql" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#prisma" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#sqlite" /></svg></div></th><td>Data banyak pelanggan dalam satu sistem, migrasi, penjaga pesanan ganda</td><td><a href="rilis.html#homtech">Homtech.id</a>, <a href="rilis.html#mr-hotel">MR Hotel</a></td></tr>
+          <tr><th scope="row">Enkripsi di perangkat</th><td>Argon2id, AES-256-GCM, tanda tangan digital</td><td><a href="rilis.html#crypt-man">Crypt-Man</a>, <a href="rilis.html#nopaste">Nopaste.Dev</a></td></tr>
+          <tr><th scope="row">Google Apps Script<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#appsscript" /></svg></div></th><td>Aplikasi web di atas Google Sheets</td><td><a href="rilis.html#absensi">Absensi GPS</a></td></tr>
           </tbody>
+          <tbody>
+          <tr class="group"><th colspan="3" scope="rowgroup">Tampilan web, HP, dan desktop</th></tr>
+          <tr><th scope="row">Next.js, React, TypeScript<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#nextjs" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#react" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#typescript" /></svg></div></th><td>Next.js 16, React 19, aplikasi web yang bisa dipasang</td><td><a href="rilis.html#mr-hotel">MR Hotel</a>, <a href="rilis.html#restotech">Restotech.id</a>, <a href="rilis.html#nopaste">Nopaste.Dev</a></td></tr>
+          <tr><th scope="row">Flutter<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#flutter" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#dart" /></svg></div></th><td>Android dan Windows, antrean saat tanpa internet</td><td><a href="rilis.html#storeme">Storeme.id</a>, <a href="rilis.html#everloop">Everloop</a></td></tr>
+          <tr><th scope="row">Filament dan Inertia<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#inertia" /></svg></div></th><td>Panel admin dan aplikasi Laravel interaktif</td><td><a href="rilis.html#platformhq">PlatformHQ</a>, <a href="rilis.html#amin-cloud">Amin Cloud</a></td></tr>
+          <tr><th scope="row">HTML, CSS, JavaScript<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#html5" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#css3" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#javascript" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#tailwind" /></svg></div></th><td>Situs ringan tanpa kerangka kerja</td><td><a href="rilis.html#mi-al-amin">MI Al-Amin</a>, situs ini</td></tr>
+          <tr><th scope="row">Rust</th><td>Pengolahan suara langsung di perangkat</td><td><a href="rilis.html#voiceme">VoiceMe</a></td></tr>
+          </tbody>
+          <tbody>
+          <tr class="group"><th colspan="3" scope="rowgroup">Server dan jaringan</th></tr>
+          <tr><th scope="row">Proxmox, LXC, ZFS<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#proxmox" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#lxc" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#zfs" /></svg></div></th><td>Disk kembar, snapshot, firewall tiap wadah</td><td><a href="server.html">Server produksi</a></td></tr>
+          <tr><th scope="row">Linux<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#debian" /></svg></div></th><td>Debian, systemd, pembaruan otomatis, membuat distro sendiri</td><td><a href="server.html">Server produksi</a>, <a href="rilis.html#manos">ManOS</a></td></tr>
+          <tr><th scope="row">MikroTik RouterOS<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#mikrotik" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#wireguard" /></svg></div></th><td>Hotspot, WireGuard, firewall, halaman login</td><td><a href="rilis.html#home-net">Home.Net</a>, <a href="server.html">router cabang</a></td></tr>
+          <tr><th scope="row">Cloudflare<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#cloudflare" /></svg></div></th><td>Tunnel, Workers, Pages, DNS</td><td><a href="rilis.html#crypt-man">Crypt-Man</a>, <a href="rilis.html#nopaste">Nopaste.Dev</a>, <a href="https://ownertech.id">ownertech.id</a></td></tr>
+          <tr><th scope="row">Tailscale, SSH, GPG<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#tailscale" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#gpg" /></svg></div></th><td>Akses pemilik dan cadangan terenkripsi</td><td><a href="server.html">Server produksi</a></td></tr>
+          </tbody>
+          <tbody>
+          <tr class="group"><th colspan="3" scope="rowgroup">Mutu kerja</th></tr>
+          <tr><th scope="row">Uji otomatis<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#vitest" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#playwright" /></svg></div></th><td>Pest, Vitest, pytest, Playwright</td><td><a href="rilis.html#kuantum">Kuantum AI</a>, <a href="rilis.html#crypt-man">Crypt-Man</a>, <a href="rilis.html#nopaste">Nopaste.Dev</a></td></tr>
+          <tr><th scope="row">Pemeriksa kode<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#eslint" /></svg></div></th><td>PHPStan, ESLint, mypy, gitleaks</td><td><a href="rilis.html#amin-cloud">Amin Cloud</a>, <a href="rilis.html#kuantum">Kuantum AI</a></td></tr>
+          <tr><th scope="row">Git dan CI<div class="ti-row"><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#git" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#githubactions" /></svg><svg class="ti" aria-hidden="true" focusable="false"><use href="img/tech.svg#docker" /></svg></div></th><td>Lebih dari 2.000 commit, GitHub Actions di runner sendiri, Docker</td><td>semua produk</td></tr>
+          <tr><th scope="row">Dokumen</th><td>Rencana produk, catatan pemasangan, catatan keputusan</td><td>semua produk</td></tr>
+          </tbody>
+
         </table>
       </div>
+      <section class="split" data-rv aria-labelledby="s-cara"><h2 id="s-cara">Cara saya bekerja</h2><div><ul class="points">
+        <li><b>Rencana sebelum kode.</b> Pemakai, alur utama, dan batasannya ditulis lebih dulu.</li>
+        <li><b>Uji yang bisa diulang.</b> Aturan penting punya uji otomatis, termasuk yang memakai basis data.</li>
+        <li><b>Aman sejak awal.</b> Akses ditutup dulu, baru dibuka seperlunya. Rahasia tidak pernah disimpan di kode.</li>
+        <li><b>Mudah diserahkan.</b> Catatan pemasangan cukup jelas untuk orang berikutnya.</li>
+      </ul></div></section>
+    </div>
 
-      <h2 class="how-title">Cara saya bekerja</h2>
-            <ol class="how">
-        <li><strong>PRD sebelum kode.</strong> Siapa penggunanya, alur utamanya, apa yang sengaja tidak dibuat.</li>
-        <li><strong>Uji yang bisa diulang.</strong> Aturan bisnis penting punya tes otomatis; tes yang butuh database ikut jalan di CI.</li>
-        <li><strong>Aman sejak awal.</strong> Default-deny, rahasia di environment, 2FA, port diuji dari luar.</li>
-        <li><strong>Bisa diserahkan.</strong> README dan catatan deploy untuk orang berikutnya, termasuk jalan buntu yang sudah dicoba.</li>
-      </ol>
-    </section>
-
-    <section class="cta-strip" aria-label="Hubungi saya">
-      <p>Versi ringkasnya ada di CV satu halaman.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="cv.html?v=20260916c">Lihat CV</a>
-        <a class="btn" href="https://wa.me/6282152400352?text=Halo%20Rafiq%2C%20saya%20lihat%20portofolio%20Anda" target="_blank" rel="noopener">Chat WhatsApp</a>
-      </div>
+    <section class="closing band" aria-labelledby="ttl-tutup">
+      <div class="sky" data-dasar="img/hero/" data-kecil aria-hidden="true"><picture><source media="(max-aspect-ratio: 5/8)" srcset="img/hero/tegak-siang-kecil.webp?v=20261202d 860w, img/hero/tegak-siang.webp?v=20261202d 1290w" sizes="84vw" /><img class="f-siang" src="img/hero/lebar-siang-kecil.webp?v=20261202d" srcset="img/hero/lebar-siang-kecil.webp?v=20261202d 1600w, img/hero/lebar-siang.webp?v=20261202d 2560w" sizes="100vw" alt="" width="2560" height="2048" loading="lazy" /></picture><picture><source media="(max-aspect-ratio: 5/8)" srcset="img/hero/tegak-malam-kecil.webp?v=20261202d 860w, img/hero/tegak-malam.webp?v=20261202d 1290w" sizes="84vw" /><img class="f-malam" src="img/hero/lebar-malam-kecil.webp?v=20261202d" srcset="img/hero/lebar-malam-kecil.webp?v=20261202d 1600w, img/hero/lebar-malam.webp?v=20261202d 2560w" sizes="100vw" alt="" width="2560" height="2048" loading="lazy" /></picture><canvas></canvas></div>
+      <button type="button" class="benda" data-ganti tabindex="-1" aria-hidden="true"></button>
+      <h2 id="ttl-tutup" data-rv="words"><span class="w" style="--i:0"><span>Proyek</span></span> <span class="w" style="--i:1"><span>berikutnya,</span></span> <span class="w" style="--i:2"><span>kita</span></span> <span class="w" style="--i:3"><span>kerjakan</span></span> <span class="w" style="--i:4"><span>bareng?</span></span></h2>
+      <p class="lead">Kirim satu pesan berisi ide atau lowongannya, lalu kita bahas cara mewujudkannya.</p>
+      <div data-rv><a class="pill" href="https://wa.me/6282152400352?text=Halo%20Rafiq%2C%20saya%20lihat%20portofolio%20Anda" target="_blank" rel="noopener"><img src="img/avatar.webp" alt="" width="96" height="96" /><span><b>Ajak kerja sama</b><span>Langsung ke WhatsApp</span></span></a></div>
+      <a class="alt-link" href="mailto:rafiqamin085252@gmail.com?subject=Peluang%20kerja%20sama">Atau kirim email <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-right" /></svg></a>
     </section>
   </main>
 
   <footer class="colophon">
-    <p>© <span id="year">2026</span> Muhammad Rafiq Amin</p>
-    <nav class="foot-links" aria-label="Tautan">
-      <a href="https://github.com/mrafiqamin24" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="fi" aria-hidden="true" focusable="false"><use href="#i-github" /></svg></a>
-      <a href="https://www.linkedin.com/in/muhammad-rafiq-amin-2524b4437" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="fi" aria-hidden="true" focusable="false"><use href="#i-linkedin" /></svg></a>
-      <a href="mailto:rafiqamin085252@gmail.com?subject=Peluang%20kerja%20sama" aria-label="Email" title="Email"><svg class="fi" aria-hidden="true" focusable="false"><use href="#i-mail" /></svg></a>
-      <a href="https://github.com/mrafiqamin24/PortFolio" target="_blank" rel="noopener" aria-label="Kode sumber halaman ini" title="Kode sumber halaman ini"><svg class="fi" aria-hidden="true" focusable="false"><use href="#i-code" /></svg></a>
-    </nav>
+    <div class="frame">
+      <div class="colophon-in">
+        <p>© <span id="year">2026</span> Muhammad Rafiq Amin</p>
+        <nav class="foot-links" aria-label="Tautan">
+          <a href="https://github.com/mrafiqamin24" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="fi" aria-hidden="true" focusable="false"><use href="#i-github" /></svg></a>
+          <a href="https://www.linkedin.com/in/muhammad-rafiq-amin-2524b4437" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="fi" aria-hidden="true" focusable="false"><use href="#i-linkedin" /></svg></a>
+          <a href="mailto:rafiqamin085252@gmail.com?subject=Peluang%20kerja%20sama" aria-label="Email" title="Email"><svg class="fi" aria-hidden="true" focusable="false"><use href="#i-mail" /></svg></a>
+          <a href="https://github.com/mrafiqamin24/PortFolio" target="_blank" rel="noopener" aria-label="Kode sumber situs ini" title="Kode sumber situs ini"><svg class="fi" aria-hidden="true" focusable="false"><use href="#i-code" /></svg></a>
+        </nav>
+      </div>
+    </div>
+    <div class="wordmark" data-rv="mark" aria-hidden="true"><span>r</span><span>a</span><span>f</span><span>i</span><span>q</span></div>
   </footer>
 
-  <script src="script.js?v=20260916c" defer></script>
+  <script src="langit.js?v=20261202d" defer></script>
+  <script src="script.js?v=20261202d" defer></script>
 </body>
 </html>

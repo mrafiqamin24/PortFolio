@@ -1,4 +1,0 @@
-{
-  "prompt": "Origin: screenshot of the owner's private Ownertech.id Flutter desktop client (client/build/windows/x64/runner/Release/ownertech_id.exe, v1.0.0) on its real login screen, connected to the Laravel API running locally on 127.0.0.1:8000, captured at a 1280x800 client window with PrintWindow via capwin.ps1 on 2026-09-16; resized to 1024 wide, WebP q72 with Pillow. Replaces the old static-demo login capture.",
-  "createdAt": "2026-09-16T02:10:00Z"
-}

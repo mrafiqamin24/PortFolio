@@ -1,0 +1,13 @@
+<!-- Varian ukuran-kecil logo Restotech.id, diturunkan dari
+     Restotech.id/public/icon.svg: ubin, kenop, kubah cloche, dan alasnya —
+     geometri dan warna aslinya, diperbesar 1.25x dan ditengahkan. Konsol/QR/
+     grafik pada logo penuh sengaja tidak ikut: pada 40-50 piksel semuanya
+     melebur jadi bintik, dan cloche-lah yang menyebut "restoran". -->
+<svg width="464" height="464" viewBox="24 24 464 464" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="#B0551A"/>
+  <g transform="translate(256 256) scale(1.25) translate(-256 -175)">
+    <circle cx="256" cy="108" r="18" fill="#E9A23B"/>
+    <path d="M104 230c8-73 71-126 152-126s144 53 152 126H104Z" fill="#FFF8F1"/>
+    <rect x="84" y="218" width="344" height="42" rx="21" fill="#FFF8F1"/>
+  </g>
+</svg>

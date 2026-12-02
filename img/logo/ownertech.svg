@@ -1,0 +1,12 @@
+<!-- Lambang W Ownertech.id — digambar ulang sebagai vektor dari
+     client/assets/branding/ownertech_appicon_fg.png (raster 1024 buatan AI
+     dengan tepi lembut). Geometrinya ditelusuri dari rasternya sendiri
+     (kontur + penyederhanaan poligon), jadi bentuk dan warnanya tetap lambang
+     yang sama; yang berubah hanya ketajaman tepinya di ukuran kecil.
+     Ubin putih membulat 26% mengikuti app icon Windows/Android-nya. -->
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="133" fill="#FFFFFF"/>
+  <path d="M46.6 193.4 181.7 372.4 242 289.3 204.5 236.7 178.2 271.8 119.1 193.4Z" fill="#002651"/>
+  <path d="M255.4 139.6 211 197.5 255.4 257.2 299.3 198.7Z" fill="#00b4b6"/>
+  <path d="M463.1 194 392.3 194 333.2 273 305.7 237.9 268.3 288.2 329.1 371.8Z" fill="#00b4b6"/>
+</svg>

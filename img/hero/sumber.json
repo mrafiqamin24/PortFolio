@@ -1,0 +1,5 @@
+{
+  "foto": "Dibuat dengan Canva AI (generate-image) pada 2026-12-02: siang, lalu malam dari foto yang sama. Bentuk lebar 2:1 dan tegak 9:16.",
+  "olahan": "Ditajamkan 4x dengan Real-ESRGAN x4plus (BSD-3) di laptop, disamakan letaknya, langit diperpanjang, dan dibuatkan peta air, langit, serta lampu oleh tools/hero.py.",
+  "bulan": "Peta permukaan LRO dari NASA SVS (domain publik), diproyeksikan menjadi bola."
+}
