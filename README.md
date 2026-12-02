@@ -16,7 +16,8 @@ matahari terbenam di balik gunung, bulan terbit, lalu lampu menyala. Tombolnya s
 | `server.html` | Diagram, spesifikasi, hal yang sudah diuji, pelajaran |
 | `keahlian.html` | Keahlian beserta proyek yang memakainya |
 | `kontak.html` | Semua kontak |
-| `cv.html` | CV siap cetak |
+| `cv.html`, `cv-en.html`, `cv.css` | CV satu halaman format Harvard, Indonesia dan Inggris |
+| `cv/` | PDF kedua CV, dicetak ulang setiap isi CV berubah |
 | `style.css` | Seluruh gaya dan animasi |
 | `langit.js` | Hero siang dan malam (WebGL) serta pergantian tema |
 | `script.js` | Menu HP, geser proyek, tab, saringan, dan kemunculan saat digulir |
@@ -34,7 +35,7 @@ matahari terbenam di balik gunung, bulan terbit, lalu lampu menyala. Tombolnya s
 ## Penting saat terbit: naikkan penanda versi
 
 Cloudflare menyimpan HTML 10 menit, tetapi CSS dan JS 4 jam. **Setiap kali mengubah `style.css`, `script.js`, `langit.js`, atau foto hero,
-ganti semua `?v=...` di keenam berkas HTML.** Nilai terakhir: `20261202d`.
+ganti semua `?v=...` di keenam berkas HTML.** Nilai terakhir: `20261202e`.
 
 ## Menjalankan lokal
 

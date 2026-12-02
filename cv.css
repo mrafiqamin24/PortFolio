@@ -1,0 +1,40 @@
+/* CV format Harvard: satu kolom, hitam putih, satu halaman A4. Dipakai cv.html dan cv-en.html. */
+:root { --ink: #000; --desk: #f1f0ea; --line: #8b877b; --blue: #1d4fd7; }
+:root[data-tema="malam"] { --desk: #0a0f1e; --line: #5b6885; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--desk); color: var(--ink); font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif; font-size: 10.6pt; line-height: 1.3; font-variant-ligatures: none; padding: 20px 14px 48px; }
+a { color: inherit; text-decoration: none; }
+.page a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px; max-width: 210mm; margin: 0 auto 16px; font-size: 15px; }
+.toolbar a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: #16181d; font-weight: 600; }
+.toolbar a:hover { border-color: #16181d; }
+.toolbar .kiri { margin-right: auto; }
+.toolbar .utama { background: var(--blue); border-color: var(--blue); color: #fff; }
+.toolbar .utama:hover { background: #163fb0; }
+[data-tema="malam"] .toolbar :focus-visible { outline-color: #a6bfff; }
+.page { max-width: 210mm; min-height: 297mm; margin: 0 auto; padding: 12mm 13mm 10mm; background: #fff; box-shadow: 0 12px 34px -18px rgba(0, 0, 0, 0.45); }
+h1 { text-align: center; font-size: 17pt; line-height: 1.15; }
+.kontak { text-align: center; font-style: normal; }
+h2 { margin: 8.5pt 0 3pt; border-bottom: 0.75pt solid #000; text-align: center; font-size: 11.4pt; line-height: 1.25; }
+.baris { display: flex; justify-content: space-between; gap: 16px; }
+.baris > :last-child { flex: none; text-align: right; }
+h3 { font-size: inherit; }
+.isi + .isi { margin-top: 5pt; }
+.isi ul { padding-left: 13pt; }
+.isi li::marker { font-size: 0.85em; }
+@media (max-width: 640px) {
+  .page { min-height: 0; padding: 22px 18px; font-size: 15px; line-height: 1.4; }
+  .kontak span { display: block; }
+  .kontak br { display: none; }
+  .toolbar { gap: 8px; font-size: 14px; }
+  .toolbar a { padding: 0 13px; }
+  .baris { flex-wrap: wrap; gap: 0 14px; }
+}
+@media print {
+  @page { size: A4; margin: 0; }
+  :root[data-tema] { --desk: #fff; }
+  body { padding: 0; }
+  .toolbar { display: none; }
+  .page { max-width: none; min-height: 0; box-shadow: none; }
+}

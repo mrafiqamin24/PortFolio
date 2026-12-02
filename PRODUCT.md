@@ -39,7 +39,7 @@ Satu orang yang membangun aplikasi bisnisnya (Laravel, Next.js, Flutter) **dan**
 - Angka yang boleh dipakai: 4.399 uji Kuantum AI (CI 29 Okt 2026), 692 uji Crypt-Man sebelum rilis, 642 uji unit dan 100 uji situs online Nopaste.Dev (24 Nov 2026), 146 berkas uji Amin Cloud, lebih dari 2.000 commit di 16 repo (2.176 tanpa MR-Hotel-App, dihitung 2026-12-02).
 - Produk kasir bernama **Storeme.id** sejak 24 Okt 2026. Ownertech.id adalah nama usaha.
 - Klien yang boleh disebut: MR Hotel, Toko Berkah Jaya, MI Al-Amin Tumbang Titi.
-- Nama kampus dan tahun lulus belum diberikan. Testimoni dan sertifikasi tidak ada. Jangan dikarang.
+- Kampus: Politeknik Negeri Ketapang, D3 Teknologi Informasi, masuk 2025, perkiraan lulus 2028, IPK 3,75 (pemilik, 2026-12-02). Sekolah menengah tidak ditampilkan. Testimoni dan sertifikasi tidak ada. Jangan dikarang.
 - Server punya satu port masuk (UDP 51820, WireGuard). Tulis "tidak ada port web atau basis data yang dibuka".
 - Kontak: WhatsApp +62 821-5240-0352, rafiqamin085252@gmail.com, LinkedIn muhammad-rafiq-amin-2524b4437, GitHub mrafiqamin24.
 
@@ -63,3 +63,4 @@ Satu orang yang membangun aplikasi bisnisnya (Laravel, Next.js, Flutter) **dan**
 4. Cepat dinilai: HRD tahu posisi, bukti, dan kontak dalam satu layar.
 5. Ringan dan bisa dirawat sendiri.
 - Mulai membuat aplikasi: November 2022 (pemilik, 2026-12-02). Herbify (Nov 2025) adalah karya pertama yang diterbitkan.
+- Ownertech.id dimulai April 2024 (pemilik, 2026-12-02; sama dengan LinkedIn).

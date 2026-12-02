@@ -4,294 +4,51 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CV | Muhammad Rafiq Amin</title>
-  <meta name="description" content="Curriculum vitae Muhammad Rafiq Amin: Full-Stack Web Developer dan DevOps Engineer. Laravel, Next.js, Flutter, MikroTik, Proxmox." />
+  <meta name="description" content="CV Muhammad Rafiq Amin: Full-Stack Web Developer dan DevOps Engineer." />
   <meta name="robots" content="noindex" />
   <script>(function (r) { var t; try { t = localStorage.getItem("tema"); } catch (e) { t = ""; } r.setAttribute("data-tema", t || (matchMedia("(prefers-color-scheme: dark)").matches ? "malam" : "siang")); })(document.documentElement);</script>
   <link rel="icon" href="img/favicon.png" type="image/png" />
-  <style>
-    @font-face {
-      font-family: "Mona Sans";
-      font-style: normal;
-      font-weight: 200 900;
-      font-stretch: 75% 125%;
-      font-display: swap;
-      src: url("fonts/mona-sans.woff2") format("woff2");
-    }
-    :root {
-      --bg: #ffffff;
-      --bg-2: #f7f5ee;
-      --ink: #1d1c19;
-      --ink-2: #57554e;
-      --rule: #e9e6dd;
-      --rule-2: #d6d2c6;
-      --live: #0d7440;
-      --font: "Mona Sans", system-ui, "Segoe UI", Roboto, Arial, sans-serif;
-    }
-    /* Mode malam hanya mengubah latar di sekitar lembar; kertas CV tetap putih. */
-    @media screen {
-      :root[data-tema="malam"] { --bg-2: #0a0f1e; }
-      :root[data-tema="malam"] body { background: #0a0f1e; }
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { caret-color: var(--ink); scrollbar-color: #c4c8ce var(--bg); scrollbar-width: thin; }
-    body {
-      background: var(--bg-2);
-      color: var(--ink);
-      font-family: var(--font);
-      font-size: 14px;
-      line-height: 1.5;
-      padding: 24px 16px 48px;
-      -webkit-font-smoothing: antialiased;
-    }
-    ::selection { background: var(--ink); color: var(--bg); }
-    :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
-    a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule-2); text-underline-offset: 0.18em; }
-    a:hover { text-decoration-color: var(--ink); }
-    .num { font-variant-numeric: tabular-nums; }
-    .toolbar {
-      max-width: 210mm;
-      margin: 0 auto 16px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .toolbar a,
-    .toolbar button {
-      display: inline-flex;
-      align-items: center;
-      min-height: 40px;
-      padding: 0 16px;
-      border: 1px solid var(--rule-2);
-      border-radius: 999px;
-      background: var(--bg);
-      color: var(--ink);
-      font: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      transition: background 0.15s ease, border-color 0.15s ease;
-    }
-    .toolbar button { background: #1d4fd7; border-color: #1d4fd7; color: #fff; }
-    .toolbar a:hover { background: var(--bg-2); border-color: #b9bec6; }
-    .toolbar button:hover { background: #163fb0; border-color: #163fb0; }
-    .page {
-      max-width: 210mm;
-      margin: 0 auto;
-      padding: 14mm 14mm 12mm;
-      border: 1px solid var(--rule-2);
-      border-radius: 10px;
-      background: var(--bg);
-      box-shadow: 0 14px 32px -20px rgba(17, 19, 24, 0.35);
-    }
-    .head {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 12px 24px;
-      align-items: end;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--ink);
-    }
-    @font-face { font-family: "Source Serif Display"; font-weight: 400; font-display: swap; src: url("fonts/source-serif-display.woff2") format("woff2"); }
-    h1 { font-family: "Source Serif Display", Georgia, serif; font-size: 36px; font-weight: 400; line-height: 1.05; letter-spacing: -0.02em; }
-    .title { margin-top: 6px; font-size: 15px; font-weight: 500; color: var(--ink-2); }
-    .contact { display: grid; gap: 2px; font-size: 12.5px; font-style: normal; text-align: right; }
-    h2 {
-      margin: 20px 0 8px;
-      padding-bottom: 5px;
-      border-bottom: 1px solid var(--rule-2);
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      color: var(--ink-2);
-    }
-    .summary { font-size: 14px; line-height: 1.55; max-width: 72ch; }
-    .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; }
-    .skills div { display: grid; grid-template-columns: 96px 1fr; gap: 10px; padding: 5px 0; border-bottom: 1px solid var(--rule); font-size: 13px; }
-    .skills dt { font-weight: 600; }
-    .skills dd { color: var(--ink-2); }
-    .items { list-style: none; }
-    .item { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
-    .item h3 { font-size: 14px; font-weight: 600; }
-    .item .when { font-size: 12.5px; color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
-    .item p { grid-column: 1 / -1; font-size: 13px; line-height: 1.5; color: var(--ink-2); }
-    .item .stack { grid-column: 1 / -1; font-size: 12.5px; font-weight: 500; color: var(--ink); }
-    .tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 1px 8px 1px 6px;
-      margin-left: 6px;
-      border: 1px solid var(--rule-2);
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 500;
-      color: var(--ink-2);
-      vertical-align: middle;
-    }
-    .tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; border: 1.5px solid currentColor; }
-    .tag-live { color: var(--live); border-color: rgba(15, 123, 63, 0.35); }
-    .tag-live::before { background: var(--live); }
-    .tag-private::before { background: var(--ink-2); }
-    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
-    .foot {
-      margin-top: 18px;
-      padding-top: 8px;
-      border-top: 1px solid var(--rule-2);
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 12px;
-      color: var(--ink-2);
-    }
-    @media (max-width: 640px) {
-      .page { padding: 20px 16px; }
-      .head, .skills, .two { grid-template-columns: 1fr; }
-      .contact { text-align: left; }
-      h1 { font-size: 26px; }
-    }
-    @media print {
-      @page { size: A4; margin: 10mm; }
-      body { padding: 0; background: #fff; font-size: 12.5px; }
-      .toolbar { display: none; }
-      .page { max-width: none; padding: 6mm 8mm; border: 0; border-radius: 0; box-shadow: none; }
-      a { text-decoration: none; }
-      .item, .skills div { break-inside: avoid; }
-    }
-  </style>
+  <link rel="alternate" hreflang="en" href="cv-en.html" />
+  <link rel="stylesheet" href="cv.css?v=20261202e" />
 </head>
 <body>
-  <div class="toolbar">
-    <a href="index.html?v=20261202d">Kembali ke portofolio</a>
-    <button type="button" onclick="window.print()">Cetak / simpan sebagai PDF</button>
-  </div>
+  <nav class="toolbar" aria-label="CV">
+    <a class="kiri" href="index.html?v=20261202e">Kembali ke portofolio</a>
+    <a href="cv-en.html?v=20261202e" lang="en" hreflang="en">English</a>
+    <a class="utama" href="cv/CV-Muhammad-Rafiq-Amin.pdf?v=20261202e" download>Unduh PDF</a>
+  </nav>
   <main class="page">
-    <header class="head">
-      <div>
-        <h1>Muhammad Rafiq Amin</h1>
-        <p class="title">Full-Stack Web Developer · DevOps Engineer</p>
-      </div>
-      <address class="contact">
-        <a href="https://wa.me/6282152400352" class="num">+62 821-5240-0352 (WhatsApp)</a>
-        <a href="mailto:rafiqamin085252@gmail.com">rafiqamin085252@gmail.com</a>
-        <a href="https://www.linkedin.com/in/muhammad-rafiq-amin-2524b4437">linkedin.com/in/muhammad-rafiq-amin-2524b4437</a>
-        <a href="https://github.com/mrafiqamin24">github.com/mrafiqamin24</a>
-        <a href="https://mra1.my.id">mra1.my.id</a>
-        <span>Kalimantan Barat, Indonesia · jarak jauh atau datang langsung</span>
-      </address>
-    </header>
+    <h1>Muhammad Rafiq Amin</h1>
+    <address class="kontak">
+      <span>Kalimantan Barat, Indonesia • <a href="mailto:rafiqamin085252@gmail.com">rafiqamin085252@gmail.com</a> • <a href="https://wa.me/6282152400352">+62 821-5240-0352</a></span><br />
+      <span><a href="https://mra1.my.id">mra1.my.id</a> • <a href="https://www.linkedin.com/in/muhammad-rafiq-amin-2524b4437">linkedin.com/in/muhammad-rafiq-amin-2524b4437</a> • <a href="https://github.com/mrafiqamin24">github.com/mrafiqamin24</a></span>
+    </address>
 
-    <h2>Ringkasan</h2>
-    <p class="summary">
-      Mahasiswa D3 Teknologi Informasi dan pendiri Ownertech.id. Saya membuat aplikasi untuk toko, restoran, dan
-      hotel dengan Laravel, Next.js, dan Flutter, lalu menjalankannya di server Proxmox yang saya rakit dan amankan
-      sendiri. Terbiasa menulis rencana sebelum kode, membuat uji otomatis, dan mencatat cara pemasangan. Lebih dari
-      2.000 commit sejak Juni 2026. Terbuka untuk magang, freelance, dan kerja penuh waktu.
-    </p>
-
-    <h2>Keahlian</h2>
-    <dl class="skills">
-      <div><dt>Backend</dt><dd>PHP 8, Laravel 12 dan 13, Node.js, Python (FastAPI), REST API, JWT, hak akses per peran, passkey</dd></div>
-      <div><dt>Frontend</dt><dd>Next.js 16, React 19, TypeScript, Inertia, Tailwind CSS 4, Filament 5, HTML/CSS/JavaScript</dd></div>
-      <div><dt>Mobile</dt><dd>Flutter, Dart, SQLite offline (Android dan Windows)</dd></div>
-      <div><dt>Data</dt><dd>MySQL 8.4, Prisma 6, SQLite, data banyak pelanggan, migrasi</dd></div>
-      <div><dt>Server</dt><dd>Proxmox VE 9, LXC, ZFS, Debian, systemd, Cloudflare Tunnel/Workers/Pages, Tailscale, SSH, GPG</dd></div>
-      <div><dt>Jaringan</dt><dd>MikroTik RouterOS, WireGuard, hotspot, firewall</dd></div>
-      <div><dt>Kualitas</dt><dd>Pest, Vitest, pytest, Playwright, PHPStan, ESLint, mypy, GitHub Actions di runner sendiri</dd></div>
-      <div><dt>Alat</dt><dd>Git, Docker, VS Code</dd></div>
-    </dl>
-
-    <h2>Proyek pilihan</h2>
-    <ul class="items">
-      <li class="item">
-        <h3>MR Hotel, pemesanan dan pengelolaan hotel <span class="tag tag-live">Bisa dibuka</span></h3>
-        <span class="when">Agu 2026 - sekarang</span>
-        <p>Tamu memesan kamar dalam enam langkah, petugas mengurus kamar, kas, dan laporan. Pindah dari Google Apps Script ke Next.js di server sendiri pada 3 November 2026. hotel.ownertech.id</p>
-        <span class="stack">Next.js · Prisma · MySQL 8.4 · Cloudflare Tunnel</span>
-      </li>
-      <li class="item">
-        <h3>Crypt-Man, penyimpan kata sandi <span class="tag tag-live">Bisa dibuka</span></h3>
-        <span class="when">Agu 2026 - sekarang</span>
-        <p>Data dikunci di browser (Argon2id, AES-256-GCM), server hanya menerima teks acak. 692 uji otomatis lulus sebelum rilis. crypt.amincloud.id</p>
-        <span class="stack">Next.js · Prisma · MySQL 8.4 · Vitest · Playwright</span>
-      </li>
-      <li class="item">
-        <h3>Server produksi <span class="tag tag-live">Bisa dibuka</span></h3>
-        <span class="when">Sep 2026 - sekarang</span>
-        <p>Server rakitan (Ryzen 9, dua pasang disk kembar) untuk Crypt-Man, MR Hotel, Everloop, dan PlatformHQ. Basis data tertutup dari internet, cadangan harian, salinan terenkripsi di luar lokasi.</p>
-        <span class="stack">Proxmox VE 9 · ZFS · LXC · Debian · Cloudflare · Tailscale · WireGuard</span>
-      </li>
-      <li class="item">
-        <h3>Storeme.id, Restotech.id, Homtech.id <span class="tag">Kode privat</span></h3>
-        <span class="when">Jun 2026 - sekarang</span>
-        <p>Tiga produk Ownertech.id: kasir toko yang jalan tanpa internet, aplikasi restoran dengan QR meja dan papan dapur, serta aplikasi hotel yang menolak pesanan ganda di basis data.</p>
-        <span class="stack">Laravel 12 · Flutter · Next.js 16 · React 19 · Prisma 6</span>
-      </li>
-      <li class="item">
-        <h3>Nopaste.Dev, editor kode dengan foto bukti <span class="tag tag-live">Bisa dibuka</span></h3>
-        <span class="when">Nov 2026</span>
-        <p>Menandai setiap hasil tempel dan membuat foto bukti bersegel tanda tangan digital. 642 uji unit dan 100 uji di situs online lulus. nopaste.mra1.my.id</p>
-        <span class="stack">React · TypeScript · CodeMirror 6 · Cloudflare Pages</span>
-      </li>
-      <li class="item">
-        <h3>Everloop, penyalur makanan surplus <span class="tag tag-live">Bisa dibuka</span></h3>
-        <span class="when">Nov 2026</span>
-        <p>Aplikasi Android untuk empat peran, lengkap dengan server dan panel admin. Dibuat untuk lomba November 2026, pembayaran dan kurir disimulasikan.</p>
-        <span class="stack">Flutter · Laravel 13 · Filament 5 · MySQL 8.4</span>
-      </li>
-      <li class="item">
-        <h3>Kuantum AI, asisten AI lokal <span class="tag">Kode privat</span></h3>
-        <span class="when">Sep 2026 - sekarang</span>
-        <p>Chat, memori, bantuan kode, dan gambar yang berjalan di komputer sendiri. Versi 1.0 rilis 21 September 2026, dijaga 4.399 uji otomatis.</p>
-        <span class="stack">Python · FastAPI · React · SQLite</span>
-      </li>
-      <li class="item">
-        <h3>ManOS, sistem operasi dari flashdisk <span class="tag">Rilis terbatas</span></h3>
-        <span class="when">Okt 2026 - sekarang</span>
-        <p>Linux turunan Debian 13 yang lolos Secure Boot, bisa dipasang ke laptop, dan menerima pembaruan sendiri.</p>
-        <span class="stack">Debian live-build · KDE Plasma · Quickshell · Hyprland</span>
-      </li>
-    </ul>
-
-    <div class="two">
-      <section>
-        <h2>Pengalaman</h2>
-        <ul class="items">
-          <li class="item">
-            <h3>Pendiri dan pengembang, Ownertech.id</h3>
-            <span class="when">Jun 2026 - sekarang</span>
-            <p>Merancang, membuat, memasang, dan merawat aplikasi usaha. Klien: MR Hotel, Toko Berkah Jaya, dan MI Al-Amin Tumbang Titi. ownertech.id</p>
-          </li>
-          <li class="item">
-            <h3>Pengelola jaringan</h3>
-            <span class="when">2026</span>
-            <p>Hotspot RT/RW berbasis MikroTik dan router cabang lewat WireGuard.</p>
-          </li>
-        </ul>
-      </section>
-      <section>
-        <h2>Pendidikan dan bahasa</h2>
-        <ul class="items">
-          <li class="item">
-            <h3>D3 Teknologi Informasi</h3>
-            <span class="when">sedang berjalan</span>
-            <p>Fokus jaringan komputer, pengembangan web, dan administrasi server.</p>
-          </li>
-          <li class="item">
-            <h3>Bahasa</h3>
-            <span class="when"></span>
-            <p>Indonesia (asli). Inggris teknis untuk dokumentasi dan kode.</p>
-          </li>
-        </ul>
-      </section>
-    </div>
-
-    <p class="foot">
-      <span>Semua proyek dan tautannya: mra1.my.id</span>
-      <span class="num">Desember 2026</span>
-    </p>
+    <section aria-labelledby="pendidikan">
+      <h2 id="pendidikan">Pendidikan</h2>
+      <div class="isi"><div class="baris"><h3>POLITEKNIK NEGERI KETAPANG</h3><span>Ketapang, Kalimantan Barat</span></div><div class="baris"><span>D3 Teknologi Informasi, IPK 3,75/4,00</span><span>2025 – Perkiraan lulus 2028</span></div><ul><li>Fokus belajar: jaringan komputer, pengembangan web, dan administrasi server.</li></ul></div>
+    </section>
+    <section aria-labelledby="pengalaman">
+      <h2 id="pengalaman">Pengalaman</h2>
+      <div class="isi"><div class="baris"><h3>OWNERTECH.ID</h3><span>Kalimantan Barat</span></div><div class="baris"><span><b>Pendiri dan Pengembang</b></span><span>April 2024 – Sekarang</span></div><ul><li>Membangun aplikasi Storeme.id (toko), Restotech.id (restoran), dan Homtech.id (hotel) memakai Laravel, Flutter, Next.js.</li><li>Melayani tiga klien dari rancangan sampai perawatan: MR Hotel, Toko Berkah Jaya, dan MI Al-Amin Tumbang Titi.</li><li>Memindahkan pemesanan MR Hotel dari Google Apps Script ke Next.js pada 3 November 2026; tamu memesan kamar dalam enam langkah.</li><li>Merancang kasir yang tetap mencatat penjualan saat internet putus, serta aturan basis data yang menolak pesanan kamar ganda.</li></ul></div>
+      <div class="isi"><div class="baris"><h3>SERVER PRODUKSI</h3><span>Proyek mandiri</span></div><div class="baris"><span><b>Administrator Server</b></span><span>September 2026 – Sekarang</span></div><ul><li>Merakit dan mengelola server Proxmox (Ryzen 9, RAM 32 GB, disk kembar ZFS) yang menjalankan empat aplikasi.</li><li>Menutup port web dan basis data dari internet dengan Cloudflare Tunnel, firewall, dan masuk dua langkah.</li><li>Mengotomatiskan cadangan harian, salinan terenkripsi di luar lokasi, dan kabar email jika cadangan gagal.</li></ul></div>
+      <div class="isi"><div class="baris"><h3>JARINGAN RT/RW DAN CABANG</h3><span>Kalimantan Barat</span></div><div class="baris"><span><b>Pengelola Jaringan</b></span><span>2026</span></div><ul><li>Mengelola hotspot MikroTik dan membuat halaman loginnya dengan pindai voucher dan sisa waktu.</li><li>Menghubungkan router cabang ke server melalui WireGuard.</li></ul></div>
+    </section>
+    <section aria-labelledby="proyek">
+      <h2 id="proyek">Proyek Teknis</h2>
+      <div class="isi"><div class="baris"><h3>Crypt-Man, penyimpan kata sandi (crypt.amincloud.id)</h3><span>Agustus 2026 – Sekarang</span></div><ul><li>Mengunci data di browser dengan Argon2id dan AES-256-GCM; 692 uji otomatis lulus sebelum rilis. Next.js, MySQL.</li></ul></div>
+      <div class="isi"><div class="baris"><h3>Kuantum AI, asisten AI lokal</h3><span>September 2026 – Sekarang</span></div><ul><li>Membangun obrolan, memori, dan bantuan kode di komputer sendiri, dijaga 4.399 uji otomatis. Python, React.</li></ul></div>
+      <div class="isi"><div class="baris"><h3>Nopaste.Dev, editor kode dengan foto bukti (nopaste.mra1.my.id)</h3><span>November 2026</span></div><ul><li>Menandai hasil tempel dan menyegel foto bukti dengan tanda tangan digital; 642 uji unit dan 100 uji online lulus.</li></ul></div>
+      <div class="isi"><div class="baris"><h3>ManOS, sistem operasi dari flashdisk</h3><span>Oktober 2026 – Sekarang</span></div><ul><li>Menyusun turunan Debian 13 yang lolos Secure Boot, bisa dipasang ke laptop, dan menerima pembaruan sendiri.</li></ul></div>
+    </section>
+    <section aria-labelledby="kegiatan">
+      <h2 id="kegiatan">Kegiatan</h2>
+      <div class="isi"><div class="baris"><h3>LOMBA APLIKASI, KARYA EVERLOOP (everloop.amincloud.id/app)</h3><span>14 November 2026</span></div><ul><li>Membangun aplikasi Android penyalur makanan layak untuk empat peran, lengkap dengan server dan panel admin. Flutter, Laravel, MySQL.</li></ul></div>
+    </section>
+    <section aria-labelledby="keterampilan">
+      <h2 id="keterampilan">Keterampilan</h2>
+      <div class="isi"><p><b>Pengalaman:</b> membuat aplikasi sejak November 2022; 22 proyek dan lebih dari 2.000 commit di 16 repositori</p><p><b>Pemrograman:</b> PHP, JavaScript, TypeScript, Dart, Python, SQL; Laravel, Next.js, React, Node.js, FastAPI, Flutter</p><p><b>Server dan jaringan:</b> Linux (Debian), Proxmox, ZFS, MySQL, Docker, Cloudflare, MikroTik RouterOS, WireGuard, Tailscale</p><p><b>Uji dan alat:</b> Pest, Vitest, pytest, Playwright, PHPStan, ESLint, Git, GitHub Actions</p><p><b>Bahasa:</b> Indonesia (asli), Inggris teknis (dokumentasi dan kode)</p></div>
+    </section>
   </main>
 </body>
 </html>
